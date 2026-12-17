@@ -14,7 +14,7 @@ and creative projects.
 `STATUS :: OPEN TO OPPORTUNITIES`
 
 Open to **remote (home office)** opportunities, part-time preferred:
-internships, junior roles, freelance projects and creative collaborations.
+junior roles, freelance projects and creative collaborations.
 
 <p>
   <a href="https://satomoit.github.io/portfolio/">Portfolio</a> ✦
