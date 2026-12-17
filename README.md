@@ -17,6 +17,7 @@ Open to **remote (home office)** opportunities, part-time preferred:
 internships, junior roles, freelance projects and creative collaborations.
 
 <p>
+  <a href="https://satomoit.github.io/portfolio/">Portfolio</a> ✦
   <a href="https://www.linkedin.com/in/josiane-de-f%C3%A1tima-bueno-362461326/">LinkedIn</a> ✦
   <a href="mailto:josiane.bueno.dev@gmail.com">Email</a> ✦
   <a href="https://www.youtube.com/@SatomoitJB">YouTube</a>
