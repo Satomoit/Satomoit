@@ -13,14 +13,13 @@ and creative projects.
 
 `STATUS :: OPEN TO OPPORTUNITIES`
 
-Open to remote internships, junior roles,
-freelance projects and creative collaborations.
+Open to **remote (home office)** opportunities, part-time preferred:
+internships, junior roles, freelance projects and creative collaborations.
 
 <p>
   <a href="https://www.linkedin.com/in/josiane-de-f%C3%A1tima-bueno-362461326/">LinkedIn</a> ✦
-    <a href="josiane.bueno.dev@gmail.com">Email</a> ✦
+  <a href="mailto:josiane.bueno.dev@gmail.com">Email</a> ✦
   <a href="https://www.youtube.com/@SatomoitJB">YouTube</a>
-  
 </p>
 
 </div>
@@ -68,13 +67,13 @@ I like creating things somewhere between **code, art and storytelling**, especia
 
 ### `languages`
 
-<img src="https://skillicons.dev/icons?i=c,cpp,cs,js,java,python,html,css" />
+<img src="https://skillicons.dev/icons?i=c,cpp,cs,js,ts,java,python,html,css" />
 
 <br>
 
 ### `development & tools`
 
-<img src="https://skillicons.dev/icons?i=react,dotnet,godot,git,github,linux,vscode,visualstudio,wordpress" />
+<img src="https://skillicons.dev/icons?i=react,dotnet,godot,supabase,docker,git,github,linux,vscode,visualstudio,wordpress" />
 
 <br>
 
@@ -108,20 +107,20 @@ I like creating things somewhere between **code, art and storytelling**, especia
 
 <td width="50%" valign="top">
 
-### `MINI GAME LABIRINTO`
+### `FGRC-M APP`
 
-Small 2D maze game developed in C.
+Mobile app for cybersecurity risk self-assessment in city halls: 32 questions, a score from 0 to 100, recommendations and a PDF report. Team project where I led the integration (routes, Supabase, local storage, admin area and tests).
 
-**C** ✦ **Graphics** ✦ **Game Dev**
+**React Native** ✦ **Expo** ✦ **TypeScript** ✦ **Supabase**
 
 <br>
 
-<a href="https://github.com/Satomoit/MiniGame_Labirinto">
+<a href="https://github.com/Satomoit/FRAMEWORK-FGRC-M-APP">
 → access case file
 </a>
 <br>
 
-`STATUS :: POSSIBLE FUTURE REWORK`
+`STATUS :: v1.2.0`
 <br><br>
 </td>
 
@@ -147,6 +146,56 @@ Narrative game project combining investigation, memories, art and storytelling.
 <br>
 
 `STATUS :: IN DEVELOPMENT`
+<br><br>
+
+</td>
+
+</tr>
+
+<tr>
+
+<td width="50%" valign="top">
+
+### `MINI GAME LABIRINTO`
+
+2D maze game inspired by Pac-Man, made in C with graphics.h (group project).
+
+**C** ✦ **Graphics** ✦ **Game Dev**
+
+<br>
+
+<a href="https://github.com/Satomoit/MiniGame_Labirinto">
+→ access case file
+</a>
+<br>
+
+`STATUS :: POSSIBLE FUTURE REWORK`
+<br><br>
+</td>
+
+<td width="50%" valign="top">
+
+### `JOGO DO GOL`
+
+3D penalty-kick game with camera controls, an automatic goalkeeper and a live scoreboard.
+
+**C++** ✦ **OpenGL** ✦ **GLUT**
+
+<br>
+
+<a href="https://youtu.be/wq-q5d4Wm-g">
+→ watch the demo
+</a>
+
+<br>
+
+<a href="https://github.com/Satomoit/Projeto-Gol_OpenGL">
+→ access case file
+</a>
+
+<br>
+
+`STATUS :: DEMO AVAILABLE`
 <br><br>
 
 </td>
